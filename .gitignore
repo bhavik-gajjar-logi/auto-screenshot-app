@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+
+# EXE & build
+dist/
+build/
+*.spec
+
+# screenshots
+screenshots/
+
+# OS
+.DS_Store
+Thumbs.db
