@@ -17,7 +17,7 @@ A modern desktop application to automatically capture screenshots at fixed inter
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/auto-screenshot-app.git
+git clone https://github.com/bhavik-gajjar-logi/auto-screenshot-app.git
 cd auto-screenshot-app
 pip install -r requirements.txt
 ```
